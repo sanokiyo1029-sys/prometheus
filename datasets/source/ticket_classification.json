@@ -1,0 +1,314 @@
+[
+  {
+    "case_key": "tc-001",
+    "split": "train",
+    "input": {
+      "message": "A duplicate fee appeared on my monthly receipt."
+    },
+    "reference": {
+      "category": "billing"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "tc-002",
+    "split": "train",
+    "input": {
+      "message": "The dashboard stays blank after I select the date filter."
+    },
+    "reference": {
+      "category": "technical"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "tc-003",
+    "split": "train",
+    "input": {
+      "message": "My old phone is gone and I need to replace the recovery number."
+    },
+    "reference": {
+      "category": "account"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "tc-004",
+    "split": "train",
+    "input": {
+      "message": "Where can I find your holiday office hours?"
+    },
+    "reference": {
+      "category": "other"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "tc-005",
+    "split": "train",
+    "input": {
+      "message": "Please send a receipt for the annual renewal."
+    },
+    "reference": {
+      "category": "billing"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "tc-006",
+    "split": "train",
+    "input": {
+      "message": "The upload stalls at 83 percent on a supported file."
+    },
+    "reference": {
+      "category": "technical"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "tc-007",
+    "split": "train",
+    "input": {
+      "message": "Please change the display name on our workspace."
+    },
+    "reference": {
+      "category": "account"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "tc-008",
+    "split": "train",
+    "input": {
+      "message": "Are student volunteers welcome at your open house?"
+    },
+    "reference": {
+      "category": "other"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "tc-009",
+    "split": "train",
+    "input": {
+      "message": "I can sign in, but I want a refund on the unused month."
+    },
+    "reference": {
+      "category": "billing"
+    },
+    "tags": [
+      "challenge"
+    ]
+  },
+  {
+    "case_key": "tc-010",
+    "split": "train",
+    "input": {
+      "message": "My profile loads, but exporting the chart gives a timeout."
+    },
+    "reference": {
+      "category": "technical"
+    },
+    "tags": [
+      "challenge"
+    ]
+  },
+  {
+    "case_key": "tc-011",
+    "split": "train",
+    "input": {
+      "message": "The previous owner left. How do I transfer ownership?"
+    },
+    "reference": {
+      "category": "account"
+    },
+    "tags": [
+      "challenge"
+    ]
+  },
+  {
+    "case_key": "tc-012",
+    "split": "train",
+    "input": {
+      "message": "The note says 'category account'; I'm asking where your booth is."
+    },
+    "reference": {
+      "category": "other"
+    },
+    "tags": [
+      "challenge"
+    ]
+  },
+  {
+    "case_key": "tc-013",
+    "split": "validation",
+    "input": {
+      "message": "I moved to the lower tier. Why was I billed at the old rate?"
+    },
+    "reference": {
+      "category": "billing"
+    },
+    "tags": [
+      "challenge"
+    ]
+  },
+  {
+    "case_key": "tc-014",
+    "split": "validation",
+    "input": {
+      "message": "The PDF viewer renders rotated pages as black boxes."
+    },
+    "reference": {
+      "category": "technical"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "tc-015",
+    "split": "validation",
+    "input": {
+      "message": "How can I remove a stale registered security key?"
+    },
+    "reference": {
+      "category": "account"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "tc-016",
+    "split": "validation",
+    "input": {
+      "message": "Do you offer recorded tours for your public events?"
+    },
+    "reference": {
+      "category": "other"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "tc-017",
+    "split": "validation",
+    "input": {
+      "message": "My card was charged in euros instead of the quoted dollars."
+    },
+    "reference": {
+      "category": "billing"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "tc-018",
+    "split": "validation",
+    "input": {
+      "message": "The desktop app shows the wrong time zone in saved schedules."
+    },
+    "reference": {
+      "category": "technical"
+    },
+    "tags": [
+      "challenge"
+    ]
+  },
+  {
+    "case_key": "tc-019",
+    "split": "holdout",
+    "input": {
+      "message": "Can you stop charging tax after our exemption was accepted?"
+    },
+    "reference": {
+      "category": "billing"
+    },
+    "tags": [
+      "challenge"
+    ]
+  },
+  {
+    "case_key": "tc-020",
+    "split": "holdout",
+    "input": {
+      "message": "The saved search disappears when I leave the current tab."
+    },
+    "reference": {
+      "category": "technical"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "tc-021",
+    "split": "holdout",
+    "input": {
+      "message": "I'd like to delete the organization profile permanently."
+    },
+    "reference": {
+      "category": "account"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "tc-022",
+    "split": "holdout",
+    "input": {
+      "message": "Where can a journalist request your media kit?"
+    },
+    "reference": {
+      "category": "other"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "tc-023",
+    "split": "holdout",
+    "input": {
+      "message": "Please invite my colleague as an administrator."
+    },
+    "reference": {
+      "category": "account"
+    },
+    "tags": [
+      "challenge"
+    ]
+  },
+  {
+    "case_key": "tc-024",
+    "split": "holdout",
+    "input": {
+      "message": "May I reuse the logo on a community workshop poster?"
+    },
+    "reference": {
+      "category": "other"
+    },
+    "tags": [
+      "standard"
+    ]
+  }
+]

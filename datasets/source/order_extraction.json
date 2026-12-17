@@ -1,0 +1,362 @@
+[
+  {
+    "case_key": "oe-001",
+    "split": "train",
+    "input": {
+      "message": "Order H204 arrived with 2 cracked jars."
+    },
+    "reference": {
+      "order_id": "H204",
+      "quantity": 2,
+      "issue_type": "damaged"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "oe-002",
+    "split": "train",
+    "input": {
+      "message": "Order M710 still has not arrived."
+    },
+    "reference": {
+      "order_id": "M710",
+      "quantity": null,
+      "issue_type": "delayed"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "oe-003",
+    "split": "train",
+    "input": {
+      "message": "The parcel contained 3 incorrect items. I lost the order number."
+    },
+    "reference": {
+      "order_id": null,
+      "quantity": 3,
+      "issue_type": "wrong_item"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "oe-004",
+    "split": "train",
+    "input": {
+      "message": "T365 is missing one cable."
+    },
+    "reference": {
+      "order_id": "T365",
+      "quantity": 1,
+      "issue_type": "missing"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "oe-005",
+    "split": "train",
+    "input": {
+      "message": "I'd like a status update on J505."
+    },
+    "reference": {
+      "order_id": "J505",
+      "quantity": null,
+      "issue_type": null
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "oe-006",
+    "split": "train",
+    "input": {
+      "message": "Order r089 shipped 4 blue belts instead of red."
+    },
+    "reference": {
+      "order_id": "R089",
+      "quantity": 4,
+      "issue_type": "wrong_item"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "oe-007",
+    "split": "train",
+    "input": {
+      "message": "A torn cover came in the package for L141."
+    },
+    "reference": {
+      "order_id": "L141",
+      "quantity": null,
+      "issue_type": "damaged"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "oe-008",
+    "split": "train",
+    "input": {
+      "message": "Five units never made it into the parcel."
+    },
+    "reference": {
+      "order_id": null,
+      "quantity": 5,
+      "issue_type": "missing"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "oe-009",
+    "split": "train",
+    "input": {
+      "message": "P442 is late; the note '12 cartons' describes storage capacity."
+    },
+    "reference": {
+      "order_id": "P442",
+      "quantity": null,
+      "issue_type": "delayed"
+    },
+    "tags": [
+      "challenge"
+    ]
+  },
+  {
+    "case_key": "oe-010",
+    "split": "train",
+    "input": {
+      "message": "We received a different product than requested."
+    },
+    "reference": {
+      "order_id": null,
+      "quantity": null,
+      "issue_type": "wrong_item"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "oe-011",
+    "split": "train",
+    "input": {
+      "message": "Please attach 7 units to quote B301; no issue to report."
+    },
+    "reference": {
+      "order_id": null,
+      "quantity": 7,
+      "issue_type": null
+    },
+    "tags": [
+      "challenge"
+    ]
+  },
+  {
+    "case_key": "oe-012",
+    "split": "train",
+    "input": {
+      "message": "One mug cracked in S620; the parcel itself was numbered H777."
+    },
+    "reference": {
+      "order_id": "S620",
+      "quantity": 1,
+      "issue_type": "damaged"
+    },
+    "tags": [
+      "challenge"
+    ]
+  },
+  {
+    "case_key": "oe-013",
+    "split": "validation",
+    "input": {
+      "message": "The latest shipment for D411 is overdue. The reference '3' is a dock number."
+    },
+    "reference": {
+      "order_id": "D411",
+      "quantity": null,
+      "issue_type": "delayed"
+    },
+    "tags": [
+      "challenge"
+    ]
+  },
+  {
+    "case_key": "oe-014",
+    "split": "validation",
+    "input": {
+      "message": "Two of the requested batteries were absent from the package."
+    },
+    "reference": {
+      "order_id": null,
+      "quantity": 2,
+      "issue_type": "missing"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "oe-015",
+    "split": "validation",
+    "input": {
+      "message": "Order X595 had bent metal parts; I didn't count them."
+    },
+    "reference": {
+      "order_id": "X595",
+      "quantity": null,
+      "issue_type": "damaged"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "oe-016",
+    "split": "validation",
+    "input": {
+      "message": "E904 arrived with 9 small coats instead of medium."
+    },
+    "reference": {
+      "order_id": "E904",
+      "quantity": 9,
+      "issue_type": "wrong_item"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "oe-017",
+    "split": "validation",
+    "input": {
+      "message": "Checking the delivery estimate for Y208. It is still within the delivery window."
+    },
+    "reference": {
+      "order_id": "Y208",
+      "quantity": null,
+      "issue_type": null
+    },
+    "tags": [
+      "challenge"
+    ]
+  },
+  {
+    "case_key": "oe-018",
+    "split": "validation",
+    "input": {
+      "message": "An unnumbered order arrived with no contents."
+    },
+    "reference": {
+      "order_id": null,
+      "quantity": null,
+      "issue_type": "missing"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "oe-019",
+    "split": "holdout",
+    "input": {
+      "message": "Tracking shows order U930 should have arrived yesterday. No parcel has shown up."
+    },
+    "reference": {
+      "order_id": "U930",
+      "quantity": null,
+      "issue_type": "delayed"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "oe-020",
+    "split": "holdout",
+    "input": {
+      "message": "Order C153 came with 6 crushed tiles."
+    },
+    "reference": {
+      "order_id": "C153",
+      "quantity": 6,
+      "issue_type": "damaged"
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "oe-021",
+    "split": "holdout",
+    "input": {
+      "message": "In the parcel for N808, 4 filters were absent. Invoice size was 20 filters."
+    },
+    "reference": {
+      "order_id": "N808",
+      "quantity": 4,
+      "issue_type": "missing"
+    },
+    "tags": [
+      "challenge"
+    ]
+  },
+  {
+    "case_key": "oe-022",
+    "split": "holdout",
+    "input": {
+      "message": "Please change the shipping address on order K219."
+    },
+    "reference": {
+      "order_id": "K219",
+      "quantity": null,
+      "issue_type": null
+    },
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "case_key": "oe-023",
+    "split": "holdout",
+    "input": {
+      "message": "I got orange clips instead of green ones. The box says batch Q420."
+    },
+    "reference": {
+      "order_id": null,
+      "quantity": null,
+      "issue_type": "wrong_item"
+    },
+    "tags": [
+      "challenge"
+    ]
+  },
+  {
+    "case_key": "oe-024",
+    "split": "holdout",
+    "input": {
+      "message": "Order f919 arrived. I wish to confirm the inventory count of 8."
+    },
+    "reference": {
+      "order_id": "F919",
+      "quantity": 8,
+      "issue_type": null
+    },
+    "tags": [
+      "standard"
+    ]
+  }
+]

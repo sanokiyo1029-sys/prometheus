@@ -1,0 +1,46 @@
+name: prometheus
+x-api: &api
+  build: ./services/api
+  environment:
+    DATABASE_URL: postgresql+psycopg://prometheus:${POSTGRES_PASSWORD:-prometheus-local}@db:5432/prometheus
+    GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+    GEMINI_MODELS: ${GEMINI_MODELS:-}
+    WEB_ORIGIN: http://localhost:3000
+    DATASET_ROOT: /datasets
+  volumes: [./datasets:/datasets:ro]
+services:
+  db:
+    image: postgres:17.12-alpine
+    environment:
+      POSTGRES_USER: prometheus
+      POSTGRES_DB: prometheus
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-prometheus-local}
+    volumes: [database:/var/lib/postgresql/data]
+    healthcheck:
+      test: [CMD-SHELL, "pg_isready -U prometheus -d prometheus"]
+      interval: 2s
+      timeout: 3s
+      retries: 25
+  api:
+    <<: *api
+    command: sh -ec "alembic upgrade head && python -m app.seed && uvicorn app.main:app --host 0.0.0.0"
+    depends_on:
+      db: {condition: service_healthy}
+    ports: ["127.0.0.1:8001:8000"]
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health')"]
+      interval: 3s
+      timeout: 3s
+      retries: 25
+  worker:
+    <<: *api
+    command: python -m app.worker
+    depends_on:
+      api: {condition: service_healthy}
+  web:
+    build: ./apps/web
+    depends_on:
+      api: {condition: service_healthy}
+    ports: ["127.0.0.1:3000:3000"]
+volumes:
+  database:

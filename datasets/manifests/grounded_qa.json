@@ -1,0 +1,11 @@
+{
+  "task_id": "grounded_qa",
+  "version": "1.0",
+  "source": "synthetic_draft",
+  "splits": {
+    "train": 12,
+    "validation": 6,
+    "holdout": 6
+  },
+  "sha256": "9c14e8e790f0f40635acb538a76c9c5ee068d7c1f3f40a2ba345a3c43a773f55"
+}

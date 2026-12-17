@@ -1,0 +1,11 @@
+{
+  "task_id": "order_extraction",
+  "version": "1.0",
+  "source": "synthetic_draft",
+  "splits": {
+    "train": 12,
+    "validation": 6,
+    "holdout": 6
+  },
+  "sha256": "5f16dfff61df917006d46aac9e0343893d082dadd86585411900a80365e1c168"
+}

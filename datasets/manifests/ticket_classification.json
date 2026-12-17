@@ -1,0 +1,11 @@
+{
+  "task_id": "ticket_classification",
+  "version": "1.0",
+  "source": "synthetic_draft",
+  "splits": {
+    "train": 12,
+    "validation": 6,
+    "holdout": 6
+  },
+  "sha256": "ca16d637f33d49f2cab28d93b489c6139182b66bcc08f75075a3ebda27170645"
+}
