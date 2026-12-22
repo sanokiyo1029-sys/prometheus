@@ -13,7 +13,7 @@ flowchart LR
 
 ## Quick start with Docker Compose
 
-Install Docker and the Compose plugin. With access to the private repository, clone it over HTTPS or use the downloaded source archive.
+Install Docker and the Compose plugin. Clone the repository over HTTPS or download the project ZIP from the [latest release](https://github.com/sanokiyo1029-sys/prometheus/releases/latest).
 
 ```sh
 git clone https://github.com/sanokiyo1029-sys/prometheus.git
